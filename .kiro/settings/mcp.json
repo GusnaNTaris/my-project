@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "python-docs": {
+      "command": "python",
+      "args": ["-m", "uv", "run", "--with", "mcp-server-docs", "--"],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "weather": {
+      "command": "python",
+      "args": ["-m", "uv", "run", "--with", "weather-tool", "--"],
+      "disabled": true,
+      "autoApprove": []
+    }
+  }
+}
